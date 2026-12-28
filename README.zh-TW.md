@@ -117,6 +117,9 @@
 - **[airpods-tui](https://github.com/annoyedmilk/airpods-tui)** — 亦列於協定章節；Linux TUI＋Waybar。
 - **[airpods-helper](https://github.com/superninjv/airpods-helper)** — 亦列於協定章節；含 GTK4 UI。
 - **[MagicPodsCore](https://github.com/steam3d/MagicPodsCore)** — 亦列於協定章節；Linux WebSocket 後端。
+- **[earbeat](https://github.com/amxv/earbeat)** — 在 Mac 上即時讀取 AirPods Pro 3 心率：選單列顯示數值與最近 10 分鐘圖表，另有 `earbeat live` 指令列工具，可輸出文字／JSON／CSV；需 Apple silicon 與 macOS 14 以上，Linux 指令尚未以實機測試（Apache-2.0）。
+- **[Track Two](https://github.com/Bitaru/Track-Two)** — macOS 選單列 App，讓兩人共用一台 Mac：把影片聲音同時送到兩副 AirPods 並各自調音量，兩副都是 AirPods 時可開啟對話模式，邊看片邊聽到對方說話（MIT）。
+- **[AirPods Control for Logi Options+](https://github.com/TeoWeber/airpods-control-logi-options-plus)** — macOS 的 Logi Options+ 外掛，把 AirPods 聆聽模式、麥克風靜音與電量放進羅技 Actions Ring；已在 AirPods Pro 3 上測試（MIT）。
 
 ---
 
@@ -150,6 +153,8 @@
 - **[EDITH](https://github.com/prabindersinghh/edith-airpods)** — iOS 26 裝置端 AI 語音助理，以 AirPods Pro 為核心：喊喚醒詞或三按耳柄即可說話，回答直接在耳中播放，並透過 AirPods 動作感測器讀取點頭或搖頭；任何會傳送、刪除或改動手機以外內容的動作（包括把任務輸入筆電終端機交給 CLI 程式碼代理）都要先點頭確認；需側載安裝，並需支援 Apple Intelligence 的 iPhone（Apache-2.0）。
 - **[FBT Pods](https://github.com/IROHAuwu/FBTPods)** — Windows：把 AirPods 綁在腿上，替 SteamVR／VRChat 做全身追蹤；透過獨立藍牙接收器讀取每顆耳機的動作感測器，算出臀部、膝蓋與腳的位置送給 SteamVR 當追蹤器（一副 AirPods＝一個追蹤器）；免安裝 exe，附配對與校正引導，介面支援英文／繁中／日文／韓文／西班牙文（Apache-2.0）。
 - **[Animate the Inanimate](https://github.com/arisaanto/animate-the-inanimate)** — iOS + macOS 研究原型：把可對話的語音角色錨定在房間裡的實體物件上，利用別在腰間的 iPhone（ARKit）追蹤位置、搭配 AirPods 頭部追蹤空間音訊（`CMHeadphoneMotionManager`），讓每個角色的聲音從物件所在方向傳來；附離線測試、Blender 回放工具與網頁回放展示（MIT）。
+- **[LookAway](https://github.com/caramelpony/LookAway)** — macOS 選單列 App，用 AirPods 動作感測器在你轉頭離開時遮住或調暗螢幕，走開時鎖定 Mac，也可順便暫停 Spotify／Apple Music（AGPL-3.0）。
+- **[SpatialPods](https://github.com/domainus/decky-spatial-pods)** — SteamOS（Steam Deck、Bazzite）的 Decky Loader 外掛：PipeWire 7.1 雙耳環繞音效，頭追模式以 L2CAP `0x1001` 讀取的 AirPods IMU 四元數即時旋轉虛擬喇叭（可獨立運作、接 OpenTrack UDP，或搭配 MagicPodsCore 修補）（GPL-3.0）。
 
 ---
 

@@ -117,6 +117,9 @@ Battery status, ANC controls, in-ear detection, and “pop-up” style UX outsid
 - **[airpods-tui](https://github.com/annoyedmilk/airpods-tui)** — Also listed under protocol; TUI + Waybar for Linux.
 - **[airpods-helper](https://github.com/superninjv/airpods-helper)** — Also listed under protocol; includes GTK4 UI.
 - **[MagicPodsCore](https://github.com/steam3d/MagicPodsCore)** — Also listed under protocol; Linux WebSocket backend.
+- **[earbeat](https://github.com/amxv/earbeat)** — Live AirPods Pro 3 heart rate on the Mac: menu-bar reading with a 10-minute chart, plus an `earbeat live` CLI with text / JSON / CSV output; Apple silicon, macOS 14+, Linux CLI untested (Apache-2.0).
+- **[Track Two](https://github.com/Bitaru/Track-Two)** — macOS menu-bar app for two listeners on one Mac: shares movie audio to two pairs of AirPods with independent volumes, and with two pairs of AirPods a Conversation mode lets you hear each other while the movie plays (MIT).
+- **[AirPods Control for Logi Options+](https://github.com/TeoWeber/airpods-control-logi-options-plus)** — macOS Logi Options+ plugin that puts AirPods listening modes, mic mute and battery on the Logitech Actions Ring; tested with AirPods Pro 3 (MIT).
 
 ---
 
@@ -150,6 +153,8 @@ Using AirPods IMU / head-tracking data for sports, VR, and controllers — the K
 - **[EDITH](https://github.com/prabindersinghh/edith-airpods)** — iOS 26 on-device AI voice assistant built around AirPods Pro: wake word or stem triple-press to talk, answers in your ear, and reads a nod or a shake from the AirPods motion sensors; anything that sends, deletes or changes something outside the phone (incl. typing a task into a laptop terminal for a CLI coding agent) waits for a nod; sideloaded build, needs an Apple Intelligence iPhone (Apache-2.0).
 - **[FBT Pods](https://github.com/IROHAuwu/FBTPods)** — Windows: full-body tracking for SteamVR / VRChat by strapping AirPods to your legs; reads each bud's motion sensors over a dedicated Bluetooth adapter and solves hips, knees and feet as SteamVR trackers (one pair = one tracker); portable exe with guided pairing and calibration, UI in English / 繁中 / 日本語 / 한국어 / Español (Apache-2.0).
 - **[Animate the Inanimate](https://github.com/arisaanto/animate-the-inanimate)** — iOS + macOS research prototype: anchors conversational voice characters to physical objects in a room using a belt-clipped iPhone (ARKit) for position and AirPods head-tracked spatial audio (`CMHeadphoneMotionManager`) so each character's voice comes from where the object stands; includes offline tests, Blender replay tools, and a web replay demo (MIT).
+- **[LookAway](https://github.com/caramelpony/LookAway)** — macOS menu-bar app that uses AirPods motion sensors to cover or dim your displays when you turn your head away and lock the Mac when you walk off, optionally pausing Spotify / Apple Music (AGPL-3.0).
+- **[SpatialPods](https://github.com/domainus/decky-spatial-pods)** — Decky Loader plugin for SteamOS (Steam Deck, Bazzite): PipeWire 7.1 binaural surround, with a head-tracked mode that rotates the virtual speakers from AirPods IMU quaternions read over L2CAP `0x1001` (standalone, OpenTrack UDP, or a MagicPodsCore patch) (GPL-3.0).
 
 ---
 
